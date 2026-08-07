@@ -7,17 +7,11 @@ name = "local-resume-ai"
 version = "0.1.0"
 description = "Privacy-first local AI application for resume and job description analysis."
 readme = "PROJECT_CONTEXT.md"
-requires-python = ">=3.12"
+requires-python = ">=3.14,<3.15"
 authors = [
     { name = "LocalResumeAI Contributors" },
 ]
 dependencies = []
-
-[project.optional-dependencies]
-dev = [
-    "pytest>=8.0",
-    "ruff>=0.6.0",
-]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -33,7 +27,7 @@ exclude = [
 ]
 line-length = 88
 src = ["src", "tests"]
-target-version = "py312"
+target-version = "py314"
 
 [tool.ruff.lint]
 select = [
@@ -42,3 +36,15 @@ select = [
     "I",
     "UP",
 ]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.3.0",
+    "pre-commit>=4.6.1",
+    "pytest>=8.0",
+    "ruff>=0.6.0",
+]
+[tool.mypy]
+python_version = "3.14"
+mypy_path = "src"
+strict = true

@@ -596,3 +596,12 @@ The project is successful when a user can:
 * Repeat the workflow for multiple jobs.
 
 The project should remain understandable to another engineer reading the repository.
+
+### Type Checking
+
+The project uses mypy with strict mode.
+
+Run:
+
+```powershell
+uv run python -m mypy src/ tests/

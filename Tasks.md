@@ -47,7 +47,7 @@ Rules:
 
 ## T002 — Create Initial Repository Structure
 
-* **Status:** TODO
+* **Status:** DONE
 * **Create:**
 ```text
 app/
@@ -81,7 +81,7 @@ docs/
 
 ## T003 — Add Type Checking
 
-* **Status:** TODO
+* **Status:** DONE
 * **Add mypy configuration.**
 * **Acceptance criteria:**
 * Mypy runs.
@@ -94,7 +94,7 @@ docs/
 
 ## T004 — Add Pre-commit
 
-* **Status:** TODO
+* **Status:** DONE
 * **Configure pre-commit for:**
 * ruff
 * formatting
@@ -102,7 +102,7 @@ docs/
 
 
 * **Acceptance criteria:**
-* `pre-commit run --all-files` works.
+* `uv run pre-commit run --all-files` works.
 
 
 
